@@ -1,0 +1,27 @@
+{
+  "name": "sports-broadcast-engine-",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+  "dev": "node --watch server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/V-M-B/Sports-Broadcast-Engine-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/V-M-B/Sports-Broadcast-Engine-/issues"
+  },
+  "homepage": "https://github.com/V-M-B/Sports-Broadcast-Engine-#readme",
+  "description": "",
+  "dependencies": {
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.2",
+    "@types/ws": "^8.18.1"
+  }
+}
